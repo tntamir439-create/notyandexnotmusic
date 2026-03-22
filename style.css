@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    padding: 2%;
+}
+
+body {
+    font-family: "Russo One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size:large;
+    background-color: #282828;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #282828;
+    color: #FFFFFF;
+    padding: 10px;
+}
+
+a.logo_name{
+    color: #FED42A;
+}
+
+.logo{
+    width: 60px;
+}
+
+
+nav{
+    width: 100%;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    width: 100%;
+}
+
+a{
+    text-decoration: none;
+    color:#FFFFFF;
+}
+
+.wave_img{
+    width: 100%;
+    display:flex;
+    height: auto;
+}
+
+.waveimgt{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    max-width: 800px;
+    margin: 0 auto;
+    height: 80vh;
+}
+
+.my_wavetext{
+    position: absolute; /*чтоб текст пверх картинки был*/
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);  /*чтоб середина текста была на середине картинки*/
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.new_songstext{
+    display: block;
+    color: #FFFFFF;
+}
+
+.imgstxts{
+    display: flex;
+    justify-content: space-between;
+}
+
+.bb{
+    padding: 20px;
+    font-size: 32px;
+}
+
+.img1{
+    width: 400px;
+    height: 400px;
+}
+
+.img2{
+    width: 400px;
+    height: 400px;
+}
+
+.img3{
+    width: 400px;
+    height: 400px;
+}
+
+.imgob{
+    position: absolute;
+    bottom: -20px;
+    width: 400px;
+    height: 190px;
+    padding: 20PX;
+}
+
+.imgob2{
+    position: absolute;
+    bottom: -20px;
+    width: 400px;
+    height: 190px;
+    padding: 20PX;
+}
+
+.imgob3{
+    position: absolute;
+    bottom: -20px;
+    width: 400px;
+    height: 190px;
+    padding: 20PX;
+}
+
+.imgtxtobl{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.imgtxtobl2{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.imgtxtobl3{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.otheropenstxt{
+    display: block;
+    color: #FFFFFF;
+}
+
+.imgtxtno{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.imgno{
+    width: 390px;
+    height: 150px;
+}
+
+.uprr{
+    display: block;
+    bottom: 0;
+    left: 0;
+    padding-bottom: 100px;
+}
+
+.upr{
+    position: fixed;
+    bottom: -21px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 999;
+    
+}
+
+.upr img{
+    max-width: 100%;
+    height: auto;
+}
